@@ -1,52 +1,48 @@
 {
-  "generatedAt": "2026-12-14T14:19:00+00:00",
-  "totalRecords": 259,
-  "successfulSources": 3,
+  "generatedAt": "2026-12-15T14:00:53+00:00",
+  "totalRecords": 300,
+  "successfulSources": 2,
   "sources": [
     {
       "source": "OwnzYou",
       "ok": true,
-      "recordCount": 40,
+      "recordCount": 60,
       "error": null,
-      "fetchedAt": "2026-12-14T14:19:00+00:00",
+      "fetchedAt": "2026-12-15T14:00:53+00:00",
       "warnings": [],
-      "latestReportedAt": "2026-11-20T22:59:20+00:00"
+      "latestReportedAt": "2026-12-14T21:57:24+00:00"
     },
     {
       "source": "Zone-Xsec",
       "ok": false,
       "recordCount": 0,
       "error": "403 Client Error: Forbidden for url: https://zone-xsec.com/archive",
-      "fetchedAt": "2026-12-14T14:19:00+00:00"
+      "fetchedAt": "2026-12-15T14:00:53+00:00"
     },
     {
       "source": "Zone-H",
       "ok": false,
       "recordCount": 0,
       "error": "Zone-H: JavaScript challenge encountered",
-      "fetchedAt": "2026-12-14T14:19:00+00:00"
+      "fetchedAt": "2026-12-15T14:00:53+00:00"
     },
     {
       "source": "Defacer.Net",
       "ok": true,
       "recordCount": 60,
       "error": null,
-      "fetchedAt": "2026-12-14T14:19:00+00:00",
+      "fetchedAt": "2026-12-15T14:00:53+00:00",
       "warnings": [],
-      "latestReportedAt": "2026-12-13T03:56:17+00:00"
+      "latestReportedAt": "2026-12-15T19:13:26+00:00"
     },
     {
       "source": "Hack Mirror",
-      "ok": true,
-      "recordCount": 11,
-      "error": null,
-      "fetchedAt": "2026-12-14T14:19:00+00:00",
-      "warnings": [
-        "Mirror detail failed: 508 Server Error: Loop Detected for url: https://hack-mirror.com/mirror/thaispine.com.html"
-      ],
-      "latestReportedAt": "2026-11-12T23:07:24+00:00"
+      "ok": false,
+      "recordCount": 0,
+      "error": "HTTPSConnectionPool(host='hack-mirror.com', port=443): Read timed out. (read timeout=15.0)",
+      "fetchedAt": "2026-12-15T14:00:53+00:00"
     }
   ],
-  "newRecords": 0,
-  "latestReportedAt": "2026-12-13T03:56:17+00:00"
+  "newRecords": 41,
+  "latestReportedAt": "2026-12-15T19:13:26+00:00"
 }

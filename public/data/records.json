@@ -11,7 +11,413 @@
     "mirrorUrl": "https://defacer.net/view/62556/",
     "mirrorAccessible": true,
     "reportedAt": "2026-12-20T10:32:37+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-e70397f7c1b6",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "Nigtraider Special",
+    "hackedUrl": "gisportal.skopje.gov.mk/...",
+    "country": "MK",
+    "countryCode": "MK",
+    "mirrorUrl": "https://ownzyou.com/zone/296097",
+    "mirrorAccessible": false,
+    "reportedAt": "2026-12-20T09:30:44+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-ec571f1cf84e",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "Ertan",
+    "hackedUrl": "pfarrei-pfaffenhofen.de/...",
+    "country": "Germany",
+    "countryCode": "DE",
+    "mirrorUrl": "https://ownzyou.com/zone/296096",
+    "mirrorAccessible": false,
+    "reportedAt": "2026-12-20T08:13:21+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-d5b674500aca",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam Special",
+    "hackedUrl": "qlvb-snv.dongnai.gov.vn/...",
+    "country": "VN",
+    "countryCode": "VN",
+    "mirrorUrl": "https://ownzyou.com/zone/296095",
+    "mirrorAccessible": false,
+    "reportedAt": "2026-12-20T00:43:52+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-3551657685ec",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "www.rohingyacmcarchive.iom.int/...",
+    "country": "Ireland",
+    "countryCode": "IE",
+    "mirrorUrl": "https://ownzyou.com/zone/296094",
+    "mirrorAccessible": false,
+    "reportedAt": "2026-12-19T23:29:36+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-6e8ad3d612e8",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "vcrrebar.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296093",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:18+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-d16ce4ad502c",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "saivijayatourism.com/...",
+    "country": "India",
+    "countryCode": "IN",
+    "mirrorUrl": "https://ownzyou.com/zone/296091",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:15+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-4da309456eae",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "phoenixfotography.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296090",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:12+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-511baa2287cc",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "manodhiratourism.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296088",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:08+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-bc3efbdc9978",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "maayonebike.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296087",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:06+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-afd819a798a8",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "irumanangal.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296086",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:03+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-8de82825b93b",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "icanwebtech.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296085",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:30:01+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-4c116ead5bfa",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "ghostwhite-kudu-554712.hostingersite.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296084",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:59+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-b8a701c8c0a5",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "doctorsplus.in/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296083",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:57+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-20082d8a7f60",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "blanchedalmond-wallaby-401934.hostingersite.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296081",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:53+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-26d37031f25a",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "almawahibgroups.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296079",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:50+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-6ee6b6055588",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "stacjaskarzysko.pl/...",
+    "country": "PL",
+    "countryCode": "PL",
+    "mirrorUrl": "https://ownzyou.com/zone/296078",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:48+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-c8923c572fd3",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "immaculate-conception.ca/...",
+    "country": "CA",
+    "countryCode": "CA",
+    "mirrorUrl": "https://ownzyou.com/zone/296077",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:46+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-35cea3344f68",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "lavenderblush-crocodile-970215.hostingersite.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296076",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:45+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-4d4cf1af9ac2",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "gophertortoiseservices.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296075",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:44+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-b17f40fde14a",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "elcdesignsgroup.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296074",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:42+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-f2f28571ff3e",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "brickandironcafe.com/...",
+    "country": "United States",
+    "countryCode": "US",
+    "mirrorUrl": "https://ownzyou.com/zone/296073",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:41+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-08f1e0a502fa",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "AWOOONE",
+    "hackedUrl": "bermanlandandpropertysolutions.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296072",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:29:40+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-b96a4ed6bc06",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "schuetzenverein-felde.de/...",
+    "country": "Germany",
+    "countryCode": "DE",
+    "mirrorUrl": "https://ownzyou.com/zone/296071",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:13:43+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-2b3d0f7863d1",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "bockenheim-aktiv.de/...",
+    "country": "Germany",
+    "countryCode": "DE",
+    "mirrorUrl": "https://ownzyou.com/zone/296070",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:10:19+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-181bd0025d53",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam Special",
+    "hackedUrl": "um.skopje.gov.mk/...",
+    "country": "MK",
+    "countryCode": "MK",
+    "mirrorUrl": "https://ownzyou.com/zone/296069",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T22:03:37+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-028b7eec94a7",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "gis.finearts.go.th/...",
+    "country": "TH",
+    "countryCode": "TH",
+    "mirrorUrl": "https://ownzyou.com/zone/296068",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T21:41:45+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-9068b1352f95",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Nigtraider Special",
+    "hackedUrl": "staging.vnsdi.gov.vn/...",
+    "country": "VN",
+    "countryCode": "VN",
+    "mirrorUrl": "https://ownzyou.com/zone/296067",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T21:21:23+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-1445be7276ca",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Nigtraider Special",
+    "hackedUrl": "servicos.saep.sp.gov.br/...",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "mirrorUrl": "https://ownzyou.com/zone/296066",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T21:17:45+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-cde8e67d8c06",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Nigtraider",
+    "hackedUrl": "doc1.oca.go.th/...",
+    "country": "TH",
+    "countryCode": "TH",
+    "mirrorUrl": "https://ownzyou.com/zone/296065",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T21:05:45+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-06fb1a1b48b5",
@@ -25,7 +431,77 @@
     "mirrorUrl": "https://defacer.net/view/62555/",
     "mirrorAccessible": true,
     "reportedAt": "2026-12-19T20:48:42+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-14f520e62bcf",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "azulfusion.com/...",
+    "country": "United States",
+    "countryCode": "US",
+    "mirrorUrl": "https://ownzyou.com/zone/296062",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T15:57:55+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-09788afdb909",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "nigtraider",
+    "hackedUrl": "gmgliving.com/...",
+    "country": "United States",
+    "countryCode": "US",
+    "mirrorUrl": "https://ownzyou.com/zone/296061",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T15:56:23+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-7d6e1832837e",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Arthy1337 Special",
+    "hackedUrl": "gisportal.skopje.gov.mk/...",
+    "country": "MK",
+    "countryCode": "MK",
+    "mirrorUrl": "https://ownzyou.com/zone/296060",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T15:53:21+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-10409879653f",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Arthy1337",
+    "hackedUrl": "yapiruhsati.turgutlu.bel.tr/...",
+    "country": "TR",
+    "countryCode": "TR",
+    "mirrorUrl": "https://ownzyou.com/zone/296059",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T15:33:45+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-5adad9b1f0ab",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Arthy1337",
+    "hackedUrl": "www.wearetherangersboys.com/...",
+    "country": "CA",
+    "countryCode": "CA",
+    "mirrorUrl": "https://ownzyou.com/zone/296058",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-19T00:13:29+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-598e29fe73e5",
@@ -39,7 +515,91 @@
     "mirrorUrl": "https://defacer.net/view/62554/",
     "mirrorAccessible": true,
     "reportedAt": "2026-12-18T23:24:03+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-27d94fee669d",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "nigtraider",
+    "hackedUrl": "yprpayments.in/...",
+    "country": "Germany",
+    "countryCode": "DE",
+    "mirrorUrl": "https://ownzyou.com/zone/296057",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T19:16:03+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-2660808ecc9c",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "azulfusion.com/...",
+    "country": "United States",
+    "countryCode": "US",
+    "mirrorUrl": "https://ownzyou.com/zone/296056",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T19:12:33+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-1a092e4af030",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "TurkHackTeam",
+    "hackedUrl": "vaishnaviec.com/...",
+    "country": "Germany",
+    "countryCode": "DE",
+    "mirrorUrl": "https://ownzyou.com/zone/296055",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T19:12:01+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-e00934c90c3c",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "nigtraider",
+    "hackedUrl": "autoshailrepair.com/...",
+    "country": "United States",
+    "countryCode": "US",
+    "mirrorUrl": "https://ownzyou.com/zone/296054",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T18:21:13+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-7dec394b0395",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "Zorrokin",
+    "hackedUrl": "www.leben-heilt.com/...",
+    "country": "France",
+    "countryCode": "FR",
+    "mirrorUrl": "https://ownzyou.com/zone/296053",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T18:12:25+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
+  },
+  {
+    "id": "wg-ee2a72fe5446",
+    "source": "OwnzYou",
+    "sourceUrl": "https://ownzyou.com/archive.php?page=2&per=20",
+    "thumbnailUrl": null,
+    "hackerName": "warnight.org",
+    "hackedUrl": "ltt-app.ly/...",
+    "country": "LY",
+    "countryCode": "LY",
+    "mirrorUrl": "https://ownzyou.com/zone/296052",
+    "mirrorAccessible": true,
+    "reportedAt": "2026-12-18T18:01:04+00:00",
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-a8e9edfbf838",
@@ -515,7 +1075,7 @@
     "mirrorUrl": "https://defacer.net/view/62552/",
     "mirrorAccessible": true,
     "reportedAt": "2026-12-15T19:13:26+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-8501a31a90ed",
@@ -1061,7 +1621,7 @@
     "mirrorUrl": "https://defacer.net/view/62551/",
     "mirrorAccessible": true,
     "reportedAt": "2026-12-13T03:56:17+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-9a2ae747eab0",
@@ -1215,7 +1775,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295664",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-25T13:06:09+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-44743427eb84",
@@ -1229,7 +1789,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295634",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-23T15:23:35+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-7c7a70c1f282",
@@ -1243,7 +1803,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295616",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:59:20+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-50cc16e89718",
@@ -1257,7 +1817,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295615",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:59:15+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-8883c8717353",
@@ -1271,7 +1831,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295614",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:59:10+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-6d976d400bb8",
@@ -1285,7 +1845,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295613",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:59:05+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-a0c9d25983a7",
@@ -1299,7 +1859,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295612",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:59:00+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-52580e0aa9b2",
@@ -1313,7 +1873,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295611",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:55+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-f75186e8cb07",
@@ -1327,7 +1887,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295610",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:47+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-8e8068799d79",
@@ -1341,7 +1901,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295609",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:43+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-35b9e442a935",
@@ -1355,7 +1915,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295608",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:40+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-6e3ac37bbd67",
@@ -1369,7 +1929,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295607",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:36+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-2fd93866ebdc",
@@ -1383,7 +1943,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295606",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:31+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-fd0e138f768b",
@@ -1397,7 +1957,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295605",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:28+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-13b5edf4ed29",
@@ -1411,7 +1971,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295604",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:24+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-c6d817b9d9fd",
@@ -1425,7 +1985,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295603",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:19+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-c83275496a4e",
@@ -1439,7 +1999,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295602",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:15+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-8bd6eed7fe73",
@@ -1453,7 +2013,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295601",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:10+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-80a34a8b8054",
@@ -1467,7 +2027,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295600",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:05+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-988ad09f5047",
@@ -1481,7 +2041,7 @@
     "mirrorUrl": "https://ownzyou.com/zone/295599",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-20T22:58:02+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-c3cc52e91205",
@@ -1761,7 +2321,7 @@
     "mirrorUrl": "https://defacer.net/view/62548/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-19T17:08:01+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-0cb0992d817c",
@@ -1775,7 +2335,7 @@
     "mirrorUrl": "https://defacer.net/view/62547/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-19T17:07:48+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-1021863865a0",
@@ -1789,7 +2349,7 @@
     "mirrorUrl": "https://defacer.net/view/62546/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-19T17:07:46+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-fe63e8042b53",
@@ -2279,7 +2839,7 @@
     "mirrorUrl": "https://defacer.net/view/62545/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-16T23:04:57+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-65636fecf6b9",
@@ -2307,7 +2867,7 @@
     "mirrorUrl": "https://defacer.net/view/62538/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-02T03:07:31+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-3912531570bb",
@@ -2321,7 +2881,7 @@
     "mirrorUrl": "https://defacer.net/view/62537/",
     "mirrorAccessible": true,
     "reportedAt": "2026-11-02T03:07:29+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-0545942e8003",
@@ -2335,7 +2895,7 @@
     "mirrorUrl": "https://defacer.net/view/62535/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-30T12:02:36+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-c0f2603fbde3",
@@ -2349,7 +2909,7 @@
     "mirrorUrl": "https://defacer.net/view/62532/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-30T08:06:43+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-bb80b7a2ea57",
@@ -2363,7 +2923,7 @@
     "mirrorUrl": "https://defacer.net/view/62526/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-30T02:57:13+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-a529095bb2f6",
@@ -2377,7 +2937,7 @@
     "mirrorUrl": "https://defacer.net/view/62524/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-30T02:56:04+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-90e3279a3726",
@@ -2391,7 +2951,7 @@
     "mirrorUrl": "https://defacer.net/view/62515/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:34+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-503f507ae569",
@@ -2405,7 +2965,7 @@
     "mirrorUrl": "https://defacer.net/view/62514/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:31+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-5ead9c4282a2",
@@ -2419,7 +2979,7 @@
     "mirrorUrl": "https://defacer.net/view/62513/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:27+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-d299c20febab",
@@ -2433,7 +2993,7 @@
     "mirrorUrl": "https://defacer.net/view/62511/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:26+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-b62cb1df695a",
@@ -2447,7 +3007,7 @@
     "mirrorUrl": "https://defacer.net/view/62512/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:26+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-5d947028f558",
@@ -2461,7 +3021,7 @@
     "mirrorUrl": "https://defacer.net/view/62510/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:25+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-a1a0ce8b47c5",
@@ -2475,7 +3035,7 @@
     "mirrorUrl": "https://defacer.net/view/62509/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:24+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-24763b062815",
@@ -2489,7 +3049,7 @@
     "mirrorUrl": "https://defacer.net/view/62508/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:23+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-a5a4a5330c70",
@@ -2503,7 +3063,7 @@
     "mirrorUrl": "https://defacer.net/view/62506/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:20+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-beb946a92de6",
@@ -2517,7 +3077,7 @@
     "mirrorUrl": "https://defacer.net/view/62507/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:20+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-645dbb8c68d0",
@@ -2531,7 +3091,7 @@
     "mirrorUrl": "https://defacer.net/view/62504/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:16+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-542f9791ef83",
@@ -2545,7 +3105,7 @@
     "mirrorUrl": "https://defacer.net/view/62505/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:16+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-917307d20b4c",
@@ -2559,7 +3119,7 @@
     "mirrorUrl": "https://defacer.net/view/62503/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:15+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-d158a7c91ce7",
@@ -2573,7 +3133,7 @@
     "mirrorUrl": "https://defacer.net/view/62500/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:13+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-b1697a872782",
@@ -2587,7 +3147,7 @@
     "mirrorUrl": "https://defacer.net/view/62501/",
     "mirrorAccessible": true,
     "reportedAt": "2026-10-29T23:19:13+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-9f2266c464c6",
@@ -4071,7 +4631,7 @@
     "mirrorUrl": "https://defacer.net/view/61389/",
     "mirrorAccessible": true,
     "reportedAt": "2026-08-04T01:28:45+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-10ed65b3f8ac",
@@ -4155,7 +4715,7 @@
     "mirrorUrl": "https://defacer.net/view/61162/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:13:03+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-578eacef7429",
@@ -4169,7 +4729,7 @@
     "mirrorUrl": "https://defacer.net/view/61161/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:13:01+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-0a076be2eeac",
@@ -4183,7 +4743,7 @@
     "mirrorUrl": "https://defacer.net/view/61156/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:12:44+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-ff3c650249db",
@@ -4197,7 +4757,7 @@
     "mirrorUrl": "https://defacer.net/view/61153/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:12:32+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-02ed60e67739",
@@ -4211,7 +4771,7 @@
     "mirrorUrl": "https://defacer.net/view/61150/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:12:21+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-d888a4bb3de2",
@@ -4225,7 +4785,7 @@
     "mirrorUrl": "https://defacer.net/view/61147/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:12:03+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-41c7fb55dcbb",
@@ -4239,7 +4799,7 @@
     "mirrorUrl": "https://defacer.net/view/61145/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:49+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-030d1d4d143b",
@@ -4253,7 +4813,7 @@
     "mirrorUrl": "https://defacer.net/view/61143/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:38+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-5662d03e1a4b",
@@ -4267,7 +4827,7 @@
     "mirrorUrl": "https://defacer.net/view/61140/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:21+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-06eefcca2b0c",
@@ -4281,7 +4841,7 @@
     "mirrorUrl": "https://defacer.net/view/61139/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:18+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-51906f3bdeea",
@@ -4295,7 +4855,7 @@
     "mirrorUrl": "https://defacer.net/view/61138/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:16+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-6ac7cb8aa736",
@@ -4309,7 +4869,7 @@
     "mirrorUrl": "https://defacer.net/view/61137/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:12+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-9c115cca80d9",
@@ -4323,7 +4883,7 @@
     "mirrorUrl": "https://defacer.net/view/61134/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:03+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-4540e37eb491",
@@ -4337,7 +4897,7 @@
     "mirrorUrl": "https://defacer.net/view/61133/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:11:00+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-6bcef6e291b6",
@@ -4351,7 +4911,7 @@
     "mirrorUrl": "https://defacer.net/view/61132/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:56+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-18d0cfd62ffe",
@@ -4365,7 +4925,7 @@
     "mirrorUrl": "https://defacer.net/view/61131/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:53+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-f4b5cbd7c680",
@@ -4379,7 +4939,7 @@
     "mirrorUrl": "https://defacer.net/view/61129/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:47+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-4d95768483f0",
@@ -4393,7 +4953,7 @@
     "mirrorUrl": "https://defacer.net/view/61127/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:40+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-39c9864049f2",
@@ -4407,7 +4967,7 @@
     "mirrorUrl": "https://defacer.net/view/61126/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:37+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-18ba733e0b3f",
@@ -4421,7 +4981,7 @@
     "mirrorUrl": "https://defacer.net/view/61125/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:34+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-5c5bc535d5f8",
@@ -4435,7 +4995,7 @@
     "mirrorUrl": "https://defacer.net/view/61123/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:29+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-56d4a8cb1789",
@@ -4449,7 +5009,7 @@
     "mirrorUrl": "https://defacer.net/view/61122/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:22+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-e3b07f290401",
@@ -4463,7 +5023,7 @@
     "mirrorUrl": "https://defacer.net/view/61121/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:21+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-316bfc4355ec",
@@ -4477,7 +5037,7 @@
     "mirrorUrl": "https://defacer.net/view/61120/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:17+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-48e2d46ef10f",
@@ -4491,7 +5051,7 @@
     "mirrorUrl": "https://defacer.net/view/61119/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:11+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-5115eeb7a428",
@@ -4505,7 +5065,7 @@
     "mirrorUrl": "https://defacer.net/view/61117/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:03+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-38dfc14da5c3",
@@ -4519,7 +5079,7 @@
     "mirrorUrl": "https://defacer.net/view/61116/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:10:00+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-56b84c6b3441",
@@ -4533,7 +5093,7 @@
     "mirrorUrl": "https://defacer.net/view/61115/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:09:58+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-570a12d494cc",
@@ -4547,7 +5107,7 @@
     "mirrorUrl": "https://defacer.net/view/61113/",
     "mirrorAccessible": true,
     "reportedAt": "2026-07-09T16:09:48+00:00",
-    "fetchedAt": "2026-12-20T05:10:40+00:00"
+    "fetchedAt": "2026-12-20T12:27:41+00:00"
   },
   {
     "id": "wg-2d1c4c7d3a21",

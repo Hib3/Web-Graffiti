@@ -72,3 +72,14 @@ The update workflow builds and deploys `dist` using GitHub Pages artifacts.
 4. Confirm collection, checks, build, and deployment all succeed.
 
 No Cloudflare Worker or backend is required for the MVP.
+
+
+## GitHub Pages deployment recovery
+
+`Update Records` waits for the exact artifact uploaded by the current attempt to appear before it starts the Pages deployment job. An attempt-specific name keeps retries from colliding with previously uploaded artifacts. GitHub errors still fail the relevant job rather than being hidden.
+
+If only the `deploy` job fails, use **Re-run failed jobs** while the artifact is retained (3 days). To rebuild and publish the latest committed records without fetching upstream sources again, select **Run workflow** → **Publish existing records without fetching sources**, or run:
+
+```sh
+gh workflow run update-records.yml --ref main -f publish_only=true
+```

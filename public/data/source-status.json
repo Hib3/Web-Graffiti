@@ -1,48 +1,46 @@
 {
-  "generatedAt": "2026-12-29T07:16:14+00:00",
-  "totalRecords": 426,
-  "successfulSources": 2,
+  "generatedAt": "2026-12-30T06:39:15+00:00",
+  "totalRecords": 456,
+  "successfulSources": 1,
   "sources": [
     {
       "source": "OwnzYou",
-      "ok": true,
-      "recordCount": 60,
-      "error": null,
-      "fetchedAt": "2026-12-29T07:16:14+00:00",
-      "warnings": [],
-      "latestReportedAt": "2026-12-23T19:38:36+00:00"
+      "ok": false,
+      "recordCount": 0,
+      "error": "HTTPSConnectionPool(host='ownzyou.com', port=443): Max retries exceeded with url: /archive (Caused by NewConnectionError(\"HTTPSConnection(host='ownzyou.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "fetchedAt": "2026-12-30T06:39:15+00:00"
     },
     {
       "source": "Zone-Xsec",
       "ok": false,
       "recordCount": 0,
       "error": "403 Client Error: Forbidden for url: https://zone-xsec.com/archive",
-      "fetchedAt": "2026-12-29T07:16:14+00:00"
+      "fetchedAt": "2026-12-30T06:39:15+00:00"
     },
     {
       "source": "Zone-H",
       "ok": false,
       "recordCount": 0,
       "error": "Zone-H: JavaScript challenge encountered",
-      "fetchedAt": "2026-12-29T07:16:14+00:00"
+      "fetchedAt": "2026-12-30T06:39:15+00:00"
     },
     {
       "source": "Defacer.Net",
       "ok": true,
       "recordCount": 60,
       "error": null,
-      "fetchedAt": "2026-12-29T07:16:14+00:00",
+      "fetchedAt": "2026-12-30T06:39:15+00:00",
       "warnings": [],
-      "latestReportedAt": "2026-12-20T10:32:37+00:00"
+      "latestReportedAt": "2026-12-30T08:32:15+00:00"
     },
     {
       "source": "Hack Mirror",
       "ok": false,
       "recordCount": 0,
       "error": "HTTPSConnectionPool(host='hack-mirror.com', port=443): Read timed out. (read timeout=15.0)",
-      "fetchedAt": "2026-12-29T07:16:14+00:00"
+      "fetchedAt": "2026-12-30T06:39:15+00:00"
     }
   ],
-  "newRecords": 0,
-  "latestReportedAt": "2026-12-23T19:38:36+00:00"
+  "newRecords": 30,
+  "latestReportedAt": "2026-12-30T08:32:15+00:00"
 }

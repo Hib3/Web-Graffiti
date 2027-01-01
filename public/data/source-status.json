@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:03:19+00:00",
-  "totalRecords": 519,
+  "generatedAt": "2027-01-01T19:56:26+00:00",
+  "totalRecords": 527,
   "successfulSources": 2,
   "sources": [
     {
@@ -8,41 +8,41 @@
       "ok": true,
       "recordCount": 59,
       "error": null,
-      "fetchedAt": "2027-01-01T07:03:19+00:00",
+      "fetchedAt": "2027-01-01T19:56:26+00:00",
       "warnings": [],
-      "latestReportedAt": "2027-01-01T00:46:39+00:00"
+      "latestReportedAt": "2027-01-01T18:12:16+00:00"
     },
     {
       "source": "Zone-Xsec",
       "ok": false,
       "recordCount": 0,
       "error": "403 Client Error: Forbidden for url: https://zone-xsec.com/archive",
-      "fetchedAt": "2027-01-01T07:03:19+00:00"
+      "fetchedAt": "2027-01-01T19:56:26+00:00"
     },
     {
       "source": "Zone-H",
       "ok": false,
       "recordCount": 0,
       "error": "Zone-H: JavaScript challenge encountered",
-      "fetchedAt": "2027-01-01T07:03:19+00:00"
+      "fetchedAt": "2027-01-01T19:56:26+00:00"
     },
     {
       "source": "Defacer.Net",
       "ok": true,
       "recordCount": 60,
       "error": null,
-      "fetchedAt": "2027-01-01T07:03:19+00:00",
+      "fetchedAt": "2027-01-01T19:56:26+00:00",
       "warnings": [],
-      "latestReportedAt": "2026-12-30T08:32:15+00:00"
+      "latestReportedAt": "2027-01-01T23:23:50+00:00"
     },
     {
       "source": "Hack Mirror",
       "ok": false,
       "recordCount": 0,
       "error": "HTTPSConnectionPool(host='hack-mirror.com', port=443): Read timed out. (read timeout=15.0)",
-      "fetchedAt": "2027-01-01T07:03:19+00:00"
+      "fetchedAt": "2027-01-01T19:56:26+00:00"
     }
   ],
-  "newRecords": 1,
-  "latestReportedAt": "2027-01-01T00:46:39+00:00"
+  "newRecords": 8,
+  "latestReportedAt": "2027-01-01T23:23:50+00:00"
 }
